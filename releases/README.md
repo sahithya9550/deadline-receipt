@@ -1,5 +1,13 @@
 # v0.1.0 downloads
 
+[View on npm](https://www.npmjs.com/package/@sahithya9550/deadline-receipt)
+
+~~~sh
+npm install @sahithya9550/deadline-receipt@0.1.0
+~~~
+
+If the new npm listing is still processing, use the direct link below.
+
 Install the independently versioned package directly from this public repository:
 
 ~~~sh
